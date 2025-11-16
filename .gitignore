@@ -1,0 +1,88 @@
+local Start = tick()
+
+game:get service(" starter GUI "):set core(" send notification " ,{
+Title = "欢迎使用TB",
+Text = "TB脚本", 
+icon = " rbxassetid://105677776902677 "，
+持续时间= 2
+})
+
+local ui = loadstring(game:HttpGet("https://pastebin.com/raw/3vQbADjh"))()
+local win = ui:new("脚本名称")
+
+local ui Tab 1 = win:Tab("と公告』",'7734068321')
+local ui Tab 2 = win:Tab("と通用类』",'7734068321')
+local ui Tab 3 = win:Tab("と服务器脚本』",'7734068321')
+
+local about = ui tab 1:section("と公告ど”，真)
+
+关于:标签("你的注入器:"..identifyexecutor())
+关于:标签("当前服务器ID:"..游戏。GameId)
+关于:标签("你的用户名:"..游戏。players . local player . display name)
+关于:标签("你的账号年龄:"..游戏。玩家.本地玩家.账号.."天")
+关于:标签("服务器名称:"..game:get service(" MarketplaceService "):get product info(game。PlaceId)。姓名)
+关于:标签("你的用户ID:"..游戏。Players.LocalPlayer.UserId)
+关于:标签("客户端ID:"..game:get service(" RbxAnalyticsService "):get clientid())
+
+local about = ui tab 1:section("と作者信息ど”，真)
+
+关于:标签("公告文本")
+关于:标签("公告文本")
+
+local about = ui tab 2:section("と公告ど”，真)—分类内功能分类
+关于:切换("无限跳“，”切换“，假”，函数(值)
+跳转=值
+游戏。UserInputService . jump request:Connect(函数()
+如果跳的话
+游戏。players . local player . character . humanoid:ChangeState(" Jumping ")
+结束
+结束)
+结束)
+    
+关于:滑块("视野“视野”，工作区。CurrentCamera.FieldOfView，10，180，false，函数(FOV)
+产卵(函数()
+while task.wait() do
+工作空间当前CurrentCameraFieldOfView = FOV
+结束
+结束)
+结束)
+
+关于:切换("夜视“，”切换“，假”，函数(值)
+如果值则
+
+游戏。Lighting.Ambient = Color3.new(1，1，1)
+
+其他
+
+游戏。Lighting.Ambient = Color3.new(0，0，0)
+
+结束
+结束)
+
+local about = ui tab 3:section("と执行ど”，真)—分类内功能分类
+关于:按钮("启动别的功能或脚本“，函数()-(单点类)
+loadstring(游戏:HttpGet('脚本链接'))()
+结束)
+
+-- 反挂机
+打印(“反Afk开”)
+local vu = game:GetService(" VirtualUser ")
+game:get service(" Players ")local player . idled:connect(function()
+vu:Button2Down(Vector2.new(0，0)，工作区。CurrentCamera.CFrame)
+等待(1)
+vu:Button2Up(Vector2.new(0，0)，工作区。CurrentCamera.CFrame)
+结束)
+
+等待(1)
+local core GUI = game:get service(" starter GUI ")
+core GUI:set core(" send notification " ,{
+Title = "缝合脚本",
+Text = "反挂机已开启",
+icon = " rbxassetid://105677776902677 "，
+持续时间= 3，
+})
+
+game:get service(" starter GUI "):set core(" send notification " ,{
+Title = "欢迎使用缝合脚本",
+Text = "加载成功!",
+icon = " rbxassetid://105677776902677 "，
